@@ -1,0 +1,7 @@
+torch
+torchvision
+numpy
+pillow
+segmentation-models-pytorch
+opencv-python
+tqdm
